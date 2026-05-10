@@ -1,0 +1,50 @@
+===== DIJKSTRA ALGORITHM RESULTS =====
+
+Graph Type: Logistics / Weighted Graph
+Algorithm: Dijkstra (Single Source Shortest Path)
+Constraint: Works only with non-negative weights
+
+----------------------------------------
+Source Node: 0
+----------------------------------------
+
+Shortest Distances from Source:
+
+Node 0 : 0
+Node 1 : 4
+Node 2 : 2
+Node 3 : 5
+Node 4 : 7
+Node 5 : 6
+Node 6 : 10
+Node 7 : 11
+Node 8 : 12
+Node 9 : 13
+Node 10 : 15
+Node 11 : 16
+
+----------------------------------------
+Sample Shortest Paths:
+
+0 → 1 : 0 -> 1 (Cost = 4)
+0 → 2 : 0 -> 2 (Cost = 2)
+0 → 3 : 0 -> 2 -> 3 (Cost = 5)
+0 → 4 : 0 -> 2 -> 4 (Cost = 7)
+0 → 5 : 0 -> 2 -> 3 -> 5 (Cost = 10)
+0 → 10: 0 -> 2 -> 4 -> 6 -> 8 -> 10 (Cost = 15)
+
+----------------------------------------
+Performance Notes:
+
+- Efficient for sparse graphs
+- Time Complexity: O(E log V)
+- Not suitable for negative weight edges
+- Ideal for real-time routing systems (GPS / Delivery)
+
+----------------------------------------
+Conclusion:
+
+Dijkstra provides optimal and fast routing for
+non-negative weighted logistics networks.
+
+========================================

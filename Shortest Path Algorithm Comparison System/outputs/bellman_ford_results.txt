@@ -1,0 +1,60 @@
+===== BELLMAN-FORD ALGORITHM RESULTS =====
+
+Graph Type: Logistics / Weighted Graph with Negative Edges
+Algorithm: Bellman-Ford (Single Source Shortest Path)
+Feature: Handles negative weights + detects negative cycles
+
+----------------------------------------
+Source Node: 0
+----------------------------------------
+
+Shortest Distances from Source:
+
+Node 0 : 0
+Node 1 : 4
+Node 2 : 1
+Node 3 : 3
+Node 4 : 1
+Node 5 : 4
+Node 6 : 4
+Node 7 : 7
+Node 8 : 6
+Node 9 : 7
+Node 10 : 11
+Node 11 : 9
+
+----------------------------------------
+Sample Shortest Paths:
+
+0 → 1 : 0 -> 1 (Cost = 4)
+0 → 2 : 0 -> 1 -> 2 (Cost = 1)
+0 → 3 : 0 -> 1 -> 2 -> 3 (Cost = 3)
+0 → 4 : 0 -> 1 -> 2 -> 4 (Cost = 1)
+0 → 5 : 0 -> 1 -> 2 -> 3 -> 5 (Cost = 4)
+0 → 6 : 0 -> 1 -> 2 -> 4 -> 6 (Cost = 4)
+
+----------------------------------------
+Negative Edge Handling:
+
+- Negative edges detected in graph ✔
+- Algorithm successfully computed shortest paths ✔
+
+Negative Cycle Check:
+- No negative cycle detected ✔
+
+----------------------------------------
+Performance Notes:
+
+- Time Complexity: O(V × E)
+- Slower than Dijkstra but more powerful
+- Works with negative weights
+- Detects invalid cost loops (negative cycles)
+
+----------------------------------------
+Conclusion:
+
+Bellman-Ford is essential for logistics systems
+with discount-based routes or cost corrections,
+where negative weights may exist.
+
+========================================

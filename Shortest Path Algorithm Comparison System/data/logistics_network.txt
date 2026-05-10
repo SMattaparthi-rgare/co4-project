@@ -1,0 +1,39 @@
+# Logistics Network Graph
+# Represents warehouses, hubs, distribution centers, and customers
+# Format: V E
+# Then: u v w (distance/cost/time)
+
+12 18
+
+# Warehouses
+0 1 5
+0 2 4
+1 2 2
+
+# Warehouses → Hubs
+1 3 6
+2 3 3
+2 4 7
+
+# Hubs connections
+3 5 4
+3 6 5
+4 6 3
+4 7 6
+
+# Distribution centers
+5 8 4
+6 8 2
+6 9 7
+7 9 3
+
+# Customers
+8 10 5
+9 10 4
+8 11 6
+9 11 2
+
+# Alternate logistics routes
+1 4 8
+3 7 5
+5 9 6

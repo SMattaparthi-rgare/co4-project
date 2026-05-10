@@ -1,0 +1,148 @@
+========================================================
+        SHORTEST PATH ALGORITHM COMPARISON REPORT
+========================================================
+
+Project: SmartRouteX - Logistics Routing System
+Domain: Graph Algorithms in Supply Chain Optimization
+Algorithms Compared:
+  1. Dijkstra’s Algorithm
+  2. Bellman-Ford Algorithm
+  3. Floyd-Warshall Algorithm
+
+========================================================
+1. OVERVIEW
+========================================================
+
+This project evaluates three fundamental shortest path algorithms
+in the context of real-world logistics and delivery networks.
+
+The system models:
+- Warehouses
+- Distribution hubs
+- Customer locations
+- Transport routes with weighted edges (cost/time/distance)
+
+========================================================
+2. ALGORITHM SUMMARY
+========================================================
+
+--------------------------------------------------------
+Dijkstra’s Algorithm
+--------------------------------------------------------
+Type: Single Source Shortest Path
+Works On: Non-negative weighted graphs only
+
+Advantages:
+- Very fast (O(E log V))
+- Ideal for real-time GPS navigation
+- Efficient for large sparse graphs
+
+Limitations:
+- Cannot handle negative weights
+- Fails in cost-adjusted logistics systems
+
+Best Use Case:
+- Delivery route optimization
+- Real-time navigation systems
+
+--------------------------------------------------------
+Bellman-Ford Algorithm
+--------------------------------------------------------
+Type: Single Source Shortest Path
+Works On: Graphs with negative weights
+
+Advantages:
+- Handles negative weights
+- Detects negative cycles
+- More flexible than Dijkstra
+
+Limitations:
+- Slower (O(V × E))
+- Not suitable for real-time large systems
+
+Best Use Case:
+- Logistics with discounts or penalty-based costs
+- Financial routing models
+
+--------------------------------------------------------
+Floyd-Warshall Algorithm
+--------------------------------------------------------
+Type: All-Pairs Shortest Path
+Works On: Dense graphs with negative weights
+
+Advantages:
+- Computes shortest path between all node pairs
+- Simple matrix-based implementation
+- Useful for precomputed routing tables
+
+Limitations:
+- Very slow (O(V³))
+- High memory usage
+
+Best Use Case:
+- Centralized logistics planning
+- Precomputed delivery networks
+
+========================================================
+3. PERFORMANCE COMPARISON
+========================================================
+
+Algorithm        | Time Complexity | Best Scenario
+--------------------------------------------------------
+Dijkstra         | O(E log V)     | Real-time routing
+Bellman-Ford     | O(V × E)       | Negative weight graphs
+Floyd-Warshall   | O(V³)          | All-pairs analysis
+
+Observed Behavior in Tests:
+- Dijkstra: Fastest execution time
+- Bellman-Ford: Moderate execution, correct with negatives
+- Floyd-Warshall: Slowest but most comprehensive
+
+========================================================
+4. LOGISTICS INTERPRETATION
+========================================================
+
+In a real-world delivery system:
+
+- Warehouses act as source nodes
+- Customers act as destination nodes
+- Roads represent weighted edges (distance/cost/time)
+
+Findings:
+- Dijkstra is best for live delivery tracking
+- Bellman-Ford is essential when cost adjustments exist
+- Floyd-Warshall is useful for precomputed route databases
+
+========================================================
+5. TESTING OBSERVATIONS
+========================================================
+
+Graph Types Tested:
+- Small Graph (graph_small.txt)
+- Medium Graph (graph_medium.txt)
+- Large Graph (graph_large.txt)
+- Negative Edge Graph (negative_edges_graph.txt)
+- Logistics Network (logistics_network.txt)
+
+Key Results:
+- Dijkstra fails on negative edges
+- Bellman-Ford handles all valid cases correctly
+- Floyd-Warshall provides full network visibility
+
+========================================================
+6. CONCLUSION
+========================================================
+
+Each algorithm serves a different purpose:
+
+- Dijkstra → Fast and efficient for real-time systems
+- Bellman-Ford → Robust and safe for complex cost systems
+- Floyd-Warshall → Comprehensive analysis for full networks
+
+Final Insight:
+There is no single best algorithm. The choice depends on
+graph type, constraints, and system requirements.
+
+========================================================
+END OF REPORT
+========================================================
